@@ -42,17 +42,19 @@ export class Projects {
 
     {
       title: '02',
-      subtitle: 'El Pollo Loco',
-      descriptionKey: 'projects.polloLoco.description',
-      imageUrl: '/images/pollo-loco.jpg',
+      subtitle: 'Voice Agent Nina',
+      descriptionKey: 'projects.nina.description',
+      imageUrl: '/images/voice-agent-nina.jpg',
       techs: [
-        { name: 'JavaScript', iconUrl: '/icons/javascript.svg' },
-        { name: 'HTML', iconUrl: '/icons/html.svg' },
-        { name: 'CSS', iconUrl: '/icons/css.svg' },
+        { name: 'ElevenLabs', iconUrl: '/icons/elevenlabs.svg' },
+        { name: 'n8n', iconUrl: '/icons/n8n.svg' },
+        { name: 'Django', iconUrl: '/icons/django.svg' },
+        { name: 'PostgreSQL', iconUrl: '/icons/postgresql.svg' },
+        { name: 'React', iconUrl: '/icons/react.svg' },
       ],
       links: [
-        { url: 'https://github.com/B-Blarr/El-Pollo-Loco', labelKey: 'projects.githubButton' },
-        { url: 'https://benjaminblarr.de/el-pollo-loco', labelKey: 'projects.liveButton' },
+        { url: 'https://github.com/B-Blarr/Voice-Agent-Hotel', labelKey: 'projects.githubButton' },
+        { url: 'https://elmblick.benjaminblarr.de', labelKey: 'projects.hotelButton' },
       ],
     },
 
