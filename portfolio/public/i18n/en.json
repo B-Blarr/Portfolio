@@ -51,7 +51,7 @@
       "description": "Task manager modelled on a Kanban board. Tasks can be assigned to users and categories, then moved between columns by drag and drop."
     },
     "nina": {
-      "description": "AI receptionist for a fictional hotel with its own website. Nina answers calls, checks availability and takes booking requests."
+      "description": "AI receptionist for a fictional hotel with its own website. Nina checks availability, takes requests and makes wake-up calls."
     },
     "cardelia": {
       "description": "Card catalogue with collection tracking: around 80,000 Pokémon cards in four languages, daily prices from several sources. Try the demo without an account."
