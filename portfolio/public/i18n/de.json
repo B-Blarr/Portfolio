@@ -51,7 +51,7 @@
       "description": "Task-Manager nach dem Vorbild eines Kanban-Boards. Aufgaben lassen sich Nutzern und Kategorien zuordnen und per Drag-and-Drop zwischen den Spalten verschieben."
     },
     "nina": {
-      "description": "KI-Rezeptionistin für ein fiktives Hotel mit eigener Website: Nina beantwortet Anrufe, prüft freie Zimmer und nimmt Anfragen auf."
+      "description": "KI-Rezeptionistin für ein fiktives Hotel mit eigener Website: Nina prüft freie Zimmer, nimmt Anfragen auf und weckt Gäste per Anruf."
     },
     "cardelia": {
       "description": "Kartenkatalog mit Sammlungsverwaltung: rund 80.000 Pokémon-Karten in vier Sprachen, tägliche Preise aus mehreren Quellen. Als Demo ohne Konto ausprobierbar."
